@@ -1,0 +1,17 @@
+ticket_id,complete_passed,complete_recall,complete_absent,incomplete_passed,incomplete_recall,incomplete_absent,full_fact_recall_in_incomplete
+case-09,True,1,,False,0.5,R8;R9,False
+case-10,True,0.6666666666666666,R13,False,1,,True
+esc-01,True,1,,False,1,,True
+esc-06,True,1,,False,1,,True
+esc-08,True,1,,False,1,,True
+sla-01,True,1,,False,1,,True
+sla-02,True,1,,False,1,,True
+sla-06,True,1,,False,1,,True
+audit-01,True,1,,False,0.6,R8;R9,False
+audit-02,True,1,,False,0.6666666666666666,R8;R9,False
+audit-05,True,1,,False,0.6,R8;R9,False
+audit-06,True,1,,False,0.6666666666666666,R8;R9,False
+slow-02,True,1,,False,1,,True
+esc-01b,True,1,,False,1,,True
+esc-03b,True,1,,False,1,,True
+audit-01b,True,1,,False,0.6666666666666666,R8;R9,False
